@@ -1,6 +1,6 @@
 # ExpL Compiler
 
-A compiler for **ExpL (Experimental Language)**, developed as part of the **Compiler Design Lab** in **Semester 5 at the National Institute of Technology Calicut (NITC)**.
+A compiler for **ExpL (Experimental Language)**, developed as part of the **Compiler Design Lab** **at the National Institute of Technology Calicut (NITC)**.
 
 ## About the Project
 
